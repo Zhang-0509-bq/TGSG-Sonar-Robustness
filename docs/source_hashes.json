@@ -1,0 +1,20 @@
+{
+  "phase1b/corruptions.py": "d8e89dd08b406d746a9ec2943c08683614a145710cf5a98d99a9e1cb73d6c689",
+  "phase2/data.py": "3f0cc9eac9074abf3fd4ed8c39c642ec42c07be8388c1c75e810da0e3d1e6611",
+  "phase2/models.py": "9c296d491e32d56545601c4736585c1ce8ce6ee446a3ce9e76a0f5227b9b90f3",
+  "phase2/evaluate_baselines.py": "6d84ff2c6465b2722645ca269a2f1b10029c6b4002b74c27485ce66c26e36c9e",
+  "phase3/__init__.py": "78bba2c9a3d5bcabaf16064450822ad747e1fb2ee02422baf5551476baeec91f",
+  "phase3/legacy.py": "dd628a6f6572be0df88ef61b5ecebedd8268777038e1c7bf280f776588db821c",
+  "phase3/augmentation.py": "4d52a45fee2f26b95a4e07a96f212499c853fde9f28c4a154da74689bb04ca31",
+  "phase3/inputs.py": "f3ac7c4035d769e98b2aed29b536858184723dee70b2857bb9b85c900a1f11e7",
+  "phase3/nets.py": "61efb45d6ebbceb0fa5d28aa27a8efa55ec27fa047fe259480c92d428a25a2c5",
+  "phase3/runtime.py": "305dafba415a93ca8556cad8ae4ce92e6d9c0ab3b3d598f5f60e67d69824e4a1",
+  "phase3/train.py": "f686da42c689d99df60371e05bba40ff6826312cf9d8962cea742d4eaeb43b9b",
+  "phase3/evaluate.py": "c54d5a0430374bf06c8b5ca12c9611916bb22f74926d7fef345012ab21a289aa",
+  "phase3e/__init__.py": "40e1b53363bee472facebe43e9f3763fc3ec0d727a140966bfaeacb428e3138e",
+  "phase3e/common.py": "8c96ea7c4994d47f8d5b287d5ed0548cfd393cbf97e5e704d1c896ba6a410630",
+  "phase3e/figures.py": "d01615621bc90c0d25d6a0dd27443ebbe4dda9705ce6b6d63cc36478dcaf7c48",
+  "phase3e/gates.py": "5ee53837e0ee6a9547bf81f7698ca5680bf23fa56f31eaa8e4e6544526d8f359",
+  "phase3e/latency.py": "1593fce0030d12cb646481d9316b026f2fed1a86fc7b2c537ccf0604d1b6acf5",
+  "phase3e/paper.py": "e46973c5603851a4f1cf5364f34598e8b51ae83246f604a569b031378c4877ab"
+}

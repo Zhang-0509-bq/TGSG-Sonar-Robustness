@@ -1,0 +1,6365 @@
+{
+  "source_sha256": "2d88f7e26a7b44b4f617dba6643e8d1b7547208e96f9200cce598387e2c47d58",
+  "classes": [
+    "bottle",
+    "can",
+    "propeller",
+    "tire",
+    "valve"
+  ],
+  "split_seed": 42,
+  "train": [
+    {
+      "split": "train",
+      "index": 0,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 3,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 7,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 9,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 11,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 12,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 13,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 14,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 15,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 22,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 23,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 24,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 25,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 29,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 31,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 32,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 34,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 35,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 36,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 37,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 39,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 41,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 43,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 44,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 45,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 46,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 47,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 48,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 50,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 51,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 56,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 57,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 58,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 59,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 60,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 61,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 62,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 66,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 67,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 69,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 70,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 71,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 72,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 73,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 79,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 80,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 85,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 86,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 87,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 90,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 92,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 93,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 95,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 97,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 98,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 99,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 100,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 102,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 104,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 105,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 107,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 110,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 111,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 115,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 116,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 117,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 119,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 121,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 123,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 126,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 127,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 128,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 129,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 132,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 137,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 140,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 141,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 145,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 146,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 149,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 150,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 151,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 152,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 155,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 156,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 158,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 159,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 160,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 163,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 164,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 165,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 166,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 167,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 171,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 173,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 174,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 175,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 176,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 177,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 179,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 182,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 183,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 184,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 185,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 187,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 189,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 190,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 193,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 194,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 195,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 196,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 198,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 199,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 200,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 201,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 202,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 205,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 206,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 208,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 209,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 215,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 218,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 219,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 221,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 224,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 226,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 227,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 228,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 230,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 235,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 236,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 237,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 240,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 241,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 243,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 244,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 250,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 252,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 253,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 254,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 255,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 259,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 261,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 264,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 267,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 269,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 270,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 271,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 273,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 276,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 278,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 279,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 280,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 283,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 285,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 290,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 291,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 292,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 293,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 294,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 296,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 304,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 308,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 310,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 311,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 312,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 314,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 319,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 322,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 323,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 326,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 327,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 329,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 330,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 332,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 333,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 335,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 339,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 342,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 343,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 347,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 348,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 349,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 352,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 355,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 357,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 358,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 359,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 360,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 361,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 366,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 367,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 368,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 370,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 371,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 372,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 373,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 375,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 376,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 377,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 378,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 380,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 382,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 383,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 385,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 387,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 389,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 390,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 391,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 392,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 393,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 394,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 395,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 396,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 397,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 402,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 404,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 406,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 409,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 413,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 415,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 416,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 418,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 422,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 423,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 424,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 426,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 429,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 431,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 433,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 434,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 435,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 436,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 438,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 440,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 441,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 445,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 447,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 448,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 450,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 452,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 454,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 457,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 459,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 461,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 462,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 464,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 465,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 467,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 468,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 470,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 473,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 475,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 476,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 478,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 479,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 480,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 481,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 482,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 483,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 485,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 486,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 489,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 490,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 491,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 492,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 495,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 498,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 499,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 500,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 501,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 502,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 503,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 507,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 508,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 510,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 512,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 513,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 518,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 520,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 521,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 523,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 526,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 529,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 530,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 531,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 532,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 534,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 535,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 536,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 537,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 539,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 544,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 545,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 546,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 547,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 548,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 551,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 552,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 553,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 554,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 555,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 556,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 557,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 558,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 560,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 562,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 563,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 564,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 565,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 567,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 569,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 570,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 571,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 573,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 576,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 577,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 579,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 581,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 582,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 585,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 586,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 587,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 589,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 590,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 591,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 593,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 596,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 598,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 599,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 600,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 602,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 604,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 605,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 607,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 608,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 610,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 611,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 613,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 614,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 615,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 618,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 619,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 620,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 621,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 623,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 627,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 628,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 630,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 632,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 633,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 634,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 635,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 637,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 638,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 641,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 642,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 644,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 645,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 646,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 651,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 653,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 654,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 656,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 659,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 661,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 662,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 663,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 664,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 665,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 669,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 670,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 671,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 674,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 676,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 678,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 679,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 682,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 684,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 685,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 687,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 688,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 689,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 693,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 695,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 697,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 700,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 702,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 705,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 706,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 707,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 714,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 716,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 721,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 724,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 725,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 726,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 728,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 730,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 733,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 739,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 741,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 743,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 744,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 745,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 746,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 748,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 750,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 752,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 753,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 755,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 756,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 757,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 759,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 760,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 761,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 762,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 764,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 765,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 767,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 768,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 769,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 774,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 775,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 777,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 778,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 779,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 781,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 784,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 786,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 787,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 788,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 789,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 790,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 792,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 793,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 794,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 795,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 796,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 798,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 803,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 804,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 807,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 808,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 811,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 812,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 815,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 817,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 819,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 820,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 821,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 822,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 824,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 830,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 831,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 832,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 833,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 834,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 836,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 837,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 839,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 840,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 841,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 846,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 847,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 851,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 852,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 855,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 856,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 858,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 859,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 860,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 861,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 863,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 864,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 865,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 866,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 867,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 868,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 872,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 873,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 874,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 876,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 877,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 878,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 881,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 882,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 883,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 885,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 889,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 890,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 891,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 892,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 893,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 894,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 895,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 896,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 897,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 899,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 900,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 905,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 907,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 909,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 911,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 913,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 915,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 916,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 917,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 918,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 923,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 924,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 925,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 927,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 930,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 931,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 933,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 936,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 937,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 938,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 941,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 943,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 944,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 947,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 949,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 950,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 951,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 957,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 958,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 959,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 960,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 962,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 963,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 965,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 969,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 970,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 973,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 975,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 978,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 979,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 980,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 982,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 983,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 984,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 986,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 987,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 988,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 989,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 990,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 991,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 992,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 995,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 997,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 999,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1000,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1002,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1006,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1007,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1008,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1011,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1013,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1015,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1016,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1018,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1019,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1020,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1021,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1022,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1025,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1027,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1028,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1029,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1030,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1031,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1039,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1041,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1042,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1044,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1045,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1046,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1047,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1048,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1052,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1055,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1056,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1057,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1058,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1059,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1060,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1061,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1063,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1064,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1070,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1072,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1073,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1074,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1076,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1078,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1079,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1080,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1084,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1087,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1088,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1090,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1093,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1096,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1097,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1098,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1099,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1100,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1102,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1103,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1104,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1105,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1107,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1109,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1113,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1115,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1116,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1124,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1127,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1129,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1130,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1131,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1132,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1134,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1135,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1138,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1140,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1143,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1146,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1148,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1149,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1150,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1151,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1153,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1158,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1159,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1160,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1161,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1162,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1164,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1167,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1168,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1169,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1171,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1173,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1176,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1179,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1180,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1183,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1184,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1185,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1186,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1190,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1193,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1194,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1197,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1199,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1202,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1204,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1205,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1207,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1208,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1209,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1210,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1212,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1213,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1215,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1216,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1217,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1218,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1219,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1220,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1222,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1223,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1224,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1227,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1228,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1230,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1231,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1233,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1236,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1237,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1240,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1241,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1242,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1244,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1246,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1248,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1249,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1253,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1258,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1260,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1261,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1265,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1266,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1272,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1275,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1278,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1281,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1282,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1283,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1285,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1287,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1288,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1290,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1292,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1293,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1295,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1298,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1299,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1300,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1305,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1306,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1309,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1314,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1316,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1317,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1318,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1320,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1321,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1322,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1324,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1325,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1329,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1330,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1331,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1333,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1337,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1339,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1341,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1343,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1344,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1346,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1349,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1350,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1351,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1352,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1353,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1356,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1359,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1362,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1363,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1364,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1365,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1367,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1368,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1369,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1370,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1374,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1375,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1379,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1381,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1382,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1384,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1385,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1386,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1387,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1388,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1392,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1393,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1395,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1396,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1397,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1400,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1402,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1403,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1404,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1405,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1406,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1408,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1409,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1410,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1413,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1414,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1416,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1417,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1420,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1421,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1423,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1424,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1425,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1426,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1428,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1430,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1431,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1432,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1433,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1434,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1438,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1440,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1441,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1442,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1444,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1446,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1447,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1448,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1451,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1452,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1453,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1454,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1457,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1460,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1463,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1464,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1465,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1466,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1468,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1469,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1473,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1474,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1475,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1478,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1479,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1481,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1482,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1485,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1486,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1487,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1488,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1489,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1490,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1494,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1495,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1496,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1497,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1498,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1499,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1500,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1501,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1502,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1503,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1504,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1505,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1506,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1507,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1508,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1511,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1512,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1513,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1515,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1517,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1518,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1520,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1524,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1525,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1527,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1528,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1529,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1530,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1533,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1534,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1536,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1537,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1538,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1540,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1542,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1544,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1545,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1550,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1551,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1552,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1553,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1554,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1559,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1560,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1561,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1562,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1566,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1569,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1570,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1571,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1573,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1574,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1575,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1576,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1577,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1579,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1580,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1581,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1582,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1589,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1590,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1591,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1592,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1595,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1597,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1598,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1599,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1600,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1601,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1602,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1606,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1608,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1611,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1612,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1614,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1615,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1617,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1618,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1619,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1620,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1621,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1628,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1630,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1632,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1633,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1635,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1637,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1640,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1641,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1644,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1645,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1647,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1649,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1650,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1653,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1655,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1656,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1657,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1659,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1660,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1661,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1664,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1667,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1668,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1669,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1670,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1671,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1672,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1674,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1675,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1676,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1677,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1679,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1680,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1681,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1682,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1684,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1686,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1688,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1690,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1693,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1695,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1697,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1698,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1699,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1701,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1702,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1703,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1704,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1705,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1707,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1708,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1709,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1710,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1712,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1713,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1715,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1716,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1717,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1718,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1719,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1720,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1721,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1723,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1725,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1726,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1728,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1731,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1732,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1734,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1737,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1738,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1740,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1742,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1743,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1744,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1746,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1747,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1748,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1749,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1751,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1753,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1754,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1755,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1760,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1761,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1762,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1765,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1766,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1767,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1769,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1770,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1772,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1775,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1776,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1777,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1778,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1780,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1781,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1783,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1788,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1789,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1793,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1796,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1797,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1798,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1799,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1800,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1802,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1804,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1805,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1808,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1811,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1812,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1816,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1817,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1818,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1819,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1820,
+      "class_name": "propeller"
+    },
+    {
+      "split": "train",
+      "index": 1821,
+      "class_name": "valve"
+    },
+    {
+      "split": "train",
+      "index": 1823,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1824,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1825,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1826,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1827,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1830,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1831,
+      "class_name": "can"
+    },
+    {
+      "split": "train",
+      "index": 1832,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1833,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1834,
+      "class_name": "bottle"
+    },
+    {
+      "split": "train",
+      "index": 1835,
+      "class_name": "tire"
+    },
+    {
+      "split": "train",
+      "index": 1836,
+      "class_name": "propeller"
+    }
+  ],
+  "val": [
+    {
+      "split": "val",
+      "index": 0,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 1,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 2,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 4,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 6,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 7,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 9,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 15,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 17,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 18,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 19,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 23,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 26,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 27,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 28,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 29,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 30,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 31,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 32,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 34,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 35,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 37,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 38,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 39,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 41,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 42,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 45,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 46,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 48,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 51,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 53,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 55,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 56,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 58,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 59,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 60,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 62,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 63,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 65,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 66,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 68,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 71,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 73,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 74,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 75,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 77,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 78,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 79,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 80,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 81,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 82,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 83,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 84,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 85,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 87,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 88,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 90,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 91,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 92,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 96,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 97,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 98,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 99,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 100,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 102,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 105,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 108,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 112,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 113,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 114,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 116,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 117,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 118,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 121,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 124,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 125,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 126,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 127,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 128,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 129,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 133,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 134,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 136,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 137,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 138,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 140,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 141,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 146,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 147,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 148,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 149,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 151,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 153,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 154,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 155,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 157,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 159,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 160,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 161,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 162,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 163,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 164,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 168,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 170,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 171,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 173,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 175,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 176,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 178,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 179,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 180,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 181,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 182,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 183,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 186,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 187,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 190,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 191,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 192,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 193,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 194,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 195,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 199,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 203,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 205,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 206,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 207,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 208,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 211,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 212,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 215,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 216,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 217,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 218,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 220,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 221,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 222,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 224,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 225,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 227,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 229,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 230,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 232,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 234,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 238,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 241,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 243,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 244,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 245,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 246,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 249,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 252,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 255,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 257,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 262,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 264,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 265,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 266,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 269,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 271,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 273,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 274,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 275,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 277,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 279,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 280,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 281,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 285,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 288,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 289,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 290,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 291,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 293,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 296,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 297,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 299,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 301,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 303,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 304,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 305,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 306,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 307,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 308,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 311,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 312,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 315,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 316,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 317,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 319,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 320,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 322,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 323,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 325,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 327,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 328,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 329,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 330,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 332,
+      "class_name": "propeller"
+    },
+    {
+      "split": "val",
+      "index": 334,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 336,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 337,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 338,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 339,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 340,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 341,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 342,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 344,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 345,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 349,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 350,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 351,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 352,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 353,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 356,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 357,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 358,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 361,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 362,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 364,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 365,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 367,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 368,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 369,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 370,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 372,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 373,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 375,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 377,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 378,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 380,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 382,
+      "class_name": "bottle"
+    },
+    {
+      "split": "val",
+      "index": 383,
+      "class_name": "can"
+    },
+    {
+      "split": "val",
+      "index": 388,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 389,
+      "class_name": "tire"
+    },
+    {
+      "split": "val",
+      "index": 392,
+      "class_name": "valve"
+    },
+    {
+      "split": "val",
+      "index": 393,
+      "class_name": "bottle"
+    }
+  ]
+}

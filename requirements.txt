@@ -1,0 +1,10 @@
+# Formal runtime: Python 3.9.24; CUDA wheels are installed separately.
+torch==2.4.0
+torchvision==0.19.0
+numpy==1.26.4
+scipy==1.13.1
+PyWavelets==1.6.0
+h5py==3.14.0
+# Plotting version was not recorded in the formal training config.
+# Optional for phase3e plotting; choose a Python-3.9-compatible version.
+matplotlib>=3.6,<3.10

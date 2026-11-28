@@ -1,0 +1,60 @@
+{
+  "batch_size": 32,
+  "epochs": 100,
+  "patience": 15,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "scheduler": {
+    "name": "CosineAnnealingLR",
+    "T_max": 100
+  },
+  "selection": "highest clean source validation macro_f1; earliest epoch on ties",
+  "statistics_source": "unaugmented source train only",
+  "augmentation": {
+    "version": "phase3-source-augmentation-v1",
+    "seed_key": [
+      "version",
+      "training_seed",
+      "epoch_1based",
+      "sample_id"
+    ],
+    "rng": "SHA256 compact JSON; first/last 16 bytes are PCG64 plan seed/frozen corrupt seed",
+    "selection_probabilities": {
+      "clean": 0.5,
+      "speckle_like": 0.1,
+      "gaussian": 0.1,
+      "blur": 0.1,
+      "contrast": 0.1,
+      "gain": 0.1
+    },
+    "uniform_strength_ranges": {
+      "speckle_like": [
+        0.02,
+        0.2
+      ],
+      "gaussian": [
+        0.005,
+        0.06
+      ],
+      "blur": [
+        0.3,
+        1.2
+      ],
+      "contrast": [
+        0.05,
+        0.4
+      ],
+      "gain": [
+        0.02,
+        0.25
+      ]
+    },
+    "bounds": [
+      0,
+      1
+    ]
+  }
+}
